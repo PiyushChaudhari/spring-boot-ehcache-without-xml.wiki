@@ -2,3 +2,4 @@
 
 1. [Create ehcache project](../wiki/Create-ehcache-project)
 1. [Configure database](../wiki/Configure-database)
+1. [Enable caching by configuration](../wiki/Caching-config)
