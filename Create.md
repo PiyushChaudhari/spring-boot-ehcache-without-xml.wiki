@@ -1,0 +1,7 @@
+Create spring boot **spring-boot-ehcache-without-xml** project. <br>
+Add below dependencies in your project.
+
+`compile('org.springframework.boot:spring-boot-starter-cache')` for cache implementation <br>
+`compile('org.springframework.boot:spring-boot-starter-data-jpa')` for JPA data store <br>
+`runtime('mysql:mysql-connector-java')` for mysql connection <br>
+`compile 'net.sf.ehcache:ehcache:2.8.3'` for ehcache implementation <br>
